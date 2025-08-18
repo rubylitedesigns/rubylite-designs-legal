@@ -12,6 +12,14 @@
       color: #000;
       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
       line-height: 1.6;
+      user-select: none; /* Prevent text/image copy */
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+    }
+    img {
+      pointer-events: none; /* Prevent saving/copying images */
+      -webkit-user-drag: none;
     }
     .navbar {
       background-color: #000;
@@ -23,7 +31,8 @@
       color: #d7c274 !important;
     }
     .highlight {
-      color: #d7c274;
+      color: #d7c274 !important;
+      font-weight: bold;
     }
     .page-header {
       background-color: #000;
@@ -47,6 +56,13 @@
     footer a:hover {
       text-decoration: underline;
     }
+    /* White menu toggler */
+    .navbar-toggler {
+      border: none;
+    }
+    .navbar-toggler-icon {
+      background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba%28255,255,255,1%29' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+    }
   </style>
 </head>
 <body>
@@ -55,39 +71,50 @@
 <nav class="navbar navbar-expand-lg">
   <div class="container">
     <a class="navbar-brand d-flex align-items-center" href="#">
-      <!-- Logo space -->
       <img src="https://raw.githubusercontent.com/rubylitedesigns/my-images/main/logo.jpg" alt="Rubylite Designs Hub Logo" height="40" class="me-1">
       <span class="highlight ml-2">Rubylite Designs</span>
     </a>
-    <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
       <span class="navbar-toggler-icon"></span>
     </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="https://rubylitedesigns.github.io/rubylite-designs-legal/privacy.html">Privacy Policy</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="https://rubylitedesigns.github.io/rubylite-designs-legal/termsofservice.html">Terms of Service</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link highlight" href="https://rubylitedesigns.github.io/rubylite-designs-legal/refundpolicy.html">Refund Policy</a>
+        </li>
+      </ul>
     </div>
+  </div>
 </nav>
 
 <!-- Page Header -->
 <header class="page-header">
   <h1 class="fw-bold">Refund Policy</h1>
-  <p class="lead">Rubylite Designs Hub – A brand under <span class="fw-bold">Rubylite Technologies Store</span></p>
 </header>
 
 <!-- Refund Policy Section -->
 <section class="content-section container">
-  <h2 class="fw-bold mb-2">Effective Date: August 11, 2025</h2>
+  <p><span class="fw-bold">Effective Date: August 11, 2025</span></p>
   <p>
-    At Rubylite Designs (a brand under Rubylite Technologies Store), we are committed to providing high-quality design training and resources. We want you to succeed, and your satisfaction matters to us. This Refund Policy explains the conditions under which refunds are granted.
+    At Rubylite Designs Hub (a brand under Rubylite Technologies Store), we are committed to providing high-quality design training and resources. We want you to succeed, and your satisfaction matters to us. This Refund Policy explains the conditions under which refunds are granted.
   </p>
 </section>
 
 <section class="content-section container">
-  <h3 class="fw-bold mb-2">🌟 Our Guarantee Promise</h3>
+  <h3 class="fw-bold mb-2">Our Guarantee Promise</h3>
   <p>
     We believe in what we teach because we’ve seen it work. When you join our course, you’re not just buying lessons—you’re investing in transformation. That’s why we back your enrollment with a 100% commitment guarantee: if you do the work and don’t see results, we’ll stand by our promise and refund you.
   </p>
 </section>
 
 <section class="content-section container">
-  <h3 class="fw-bold mb-2">1. Standard Refunds for Digital Products & Courses</h3>
+  <h3 class="fw-bold mb-2">1. Standard Refunds for Digital Products &amp; Courses</h3>
   <p>Due to the digital nature of our courses and training materials, all sales are considered final once access is granted.</p>
   <p>Refunds will only be considered in the following cases:</p>
   <ul>
@@ -142,8 +169,8 @@
   <h3 class="fw-bold mb-2">6. Contact Us</h3>
   <p>For all payment or refund inquiries, please reach us at:</p>
   <p>
-    Rubylite Designs<br>
-    (Brand under Rubylite Technologies Store)<br>
+    Rubylite Designs Hub<br>
+    (A brand under Rubylite Technologies Store)<br>
     Email: <a href="mailto:rubylitecreations@gmail.com">rubylitecreations@gmail.com</a><br>
     Phone: <a href="tel:+2349012794162">+2349012794162</a><br>
     Address: Plot 8 Chairman Street, Sabo-Iyakpi, Auchi, Edo State
@@ -152,8 +179,8 @@
 
 <!-- Footer -->
 <footer>
-  <p>&copy; <span id="year"></span> Rubylite Designs Hub | A brand under Rubylite Technologies Store</p>
-  <p><a href="privacy.html">Privacy Policy</a> | <a href="termsofservice.html">Terms of Service</a> | <a href="refundpolicy.html">Refund Policy</a></p>
+  <p>&copy; <span id="year"></span> Rubylite Designs Hub</p>
+  <p><a href="https://rubylitedesigns.github.io/rubylite-designs-legal/privacy.html">Privacy Policy</a> | <a href="https://rubylitedesigns.github.io/rubylite-designs-legal/termsofservice.html">Terms of Service</a> | <a href="https://rubylitedesigns.github.io/rubylite-designs-legal/refundpolicy.html">Refund Policy</a></p>
 </footer>
 
 <!-- Bootstrap 5 JS + Popper -->
